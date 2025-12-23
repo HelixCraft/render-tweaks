@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.redstone.rendertweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRendererMixin",
+    "EntityRenderStateAccessor",
+    "LivingEntityRendererMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "EntityRenderDispatcherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
